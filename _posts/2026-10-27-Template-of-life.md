@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "关于模板"
+title: "人生模板"
 date: 2026-10-27 13:42:00
 description: ""
 categories: [Life]
