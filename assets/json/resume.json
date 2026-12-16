@@ -95,15 +95,15 @@
   ],
   "awards": [
     {
-      "title": "Visiting Ph.D. Scholarship",
-      "date": "2025",
-      "awarder": "China Scholarship Council",
+      "title": "The First Prize Academic Scholarship",
+      "years": [2026, 2025, 2024],
+      "awarder": "Beihang University",
       "summary": ""
     },
     {
-      "title": "The First Prize Academic Scholarship",
+      "title": "Visiting Ph.D. Scholarship",
       "date": "2025",
-      "awarder": "Beihang University",
+      "awarder": "China Scholarship Council",
       "summary": ""
     },
     {
@@ -114,25 +114,13 @@
     },
     {
       "title": "Excellent League Member",
-      "date": "2025",
-      "awarder": "Beihang University",
-      "summary": ""
-    },
-    {
-      "title": "The First Prize Academic Scholarship",
-      "date": "2024",
+      "years": [2026, 2025, 2024],
       "awarder": "Beihang University",
       "summary": ""
     },
     {
       "title": "Merit Student",
-      "date": "2024",
-      "awarder": "Beihang University",
-      "summary": ""
-    },
-    {
-      "title": "Excellent League Member",
-      "date": "2024",
+      "years": [2024, 2022],
       "awarder": "Beihang University",
       "summary": ""
     },
@@ -145,12 +133,6 @@
     {
       "title": "Outstanding Graduate Student",
       "date": "2023",
-      "awarder": "Beihang University",
-      "summary": ""
-    },
-    {
-      "title": "Merit Student",
-      "date": "2022",
       "awarder": "Beihang University",
       "summary": ""
     },
